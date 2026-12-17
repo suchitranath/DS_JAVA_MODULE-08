@@ -1,5 +1,4 @@
 # Ex12 Add Elements from an Array into a TreeSet
-## DATE:14-11-2025
 ## AIM:
 To write a Java program that adds elements from an array into a TreeSet and displays the elements in sorted order.
 ## Algorithm
@@ -15,8 +14,8 @@ To write a Java program that adds elements from an array into a TreeSet and disp
 ```
 /*
 Program that adds elements from an array into a TreeSet and displays the elements in sorted order.
-Developed by: SINAGMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber: 212223220112
 */
 import java.util.*;
 
