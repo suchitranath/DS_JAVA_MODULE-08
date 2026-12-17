@@ -1,5 +1,5 @@
 # Ex14 Tracking the First Unique Number in a Stream using LinkedHashMap
-## DATE:14-11-2025
+
 ## AIM:
 To implement a program that tracks the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
 
@@ -17,8 +17,8 @@ To implement a program that tracks the first unique (non-repeating) number in a 
 ```
 /*
 Program to track the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by:SUCHITRA NATH
+RegisterNumber: 212223220112
 */
 import java.util.*;
 
