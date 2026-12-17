@@ -1,5 +1,5 @@
 # Ex11 Convert HashSet to ArrayList in Java
-## DATE:14-11-2025
+
 ## AIM:
 To convert a collection of distinct integers stored in a HashSet into an ArrayList and display its contents.
 ## Algorithm
@@ -17,8 +17,8 @@ To convert a collection of distinct integers stored in a HashSet into an ArrayLi
 ```
 /*
 Program to To convert a collection of distinct integers stored in a HashSet into an ArrayList and display its contents.
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber:  212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber:  212223220112
 */
 import java.util.*;
 
